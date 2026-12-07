@@ -1,0 +1,12 @@
+
+officer,department,day,time,available
+Mr. Rajesh,Loans,Monday,10:00 AM,yes
+Ms. Priya,Accounts,Monday,11:00 AM,yes
+Mr. Kumar,Cards,Tuesday,10:30 AM,yes
+Ms. Divya,Customer Support,Tuesday,02:00 PM,yes
+Mr. Arun,Loans,Wednesday,11:00 AM,yes
+Ms. Sneha,Net Banking,Wednesday,02:30 PM,yes
+Mr. Vijay,Accounts,Thursday,10:00 AM,yes
+Ms. Anjali,Cards,Thursday,01:00 PM,no
+Mr. Sanjay,Customer Support,Friday,11:30 AM,yes
+Ms. Nithya,Fixed Deposit,Friday,03:00 PM,yes
