@@ -1,0 +1,5 @@
+Create a concise three-part summary:
+1. issue: what the customer needed
+2. action: what the agent did
+3. outcome: what happened by the end of the call
+Do not invent an outcome that is not supported by the transcript.
